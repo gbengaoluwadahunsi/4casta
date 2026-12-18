@@ -23,7 +23,7 @@ export async function POST(request: NextRequest) {
       response = "I can help you: Navigate to pages (say 'Go to forecast'), explain forecasts and predictions, show branch data, and answer questions about your role. Try asking about 'forecasts', 'branches', 'actuals', or 'users'."
     }
     else if (lowerMessage.includes("hello") || lowerMessage.includes("hi") || lowerMessage.includes("hey")) {
-      response = "Hello! I'm your 4casta AI assistant. I can help you navigate the app with voice commands or answer questions about your data. What would you like to know?"
+      response = "Hello! I'm your 4castaai assistant. I can help you navigate the app with voice commands or answer questions about your data. What would you like to know?"
     }
     else if (lowerMessage.includes("performance") || lowerMessage.includes("metrics") || lowerMessage.includes("stats")) {
       response = "Your performance metrics are available in the Dashboard. It shows key KPIs, forecast vs budget comparisons, and regional performance. Visit the Dashboard for a complete overview."

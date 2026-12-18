@@ -3,7 +3,7 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/* 4casta - Design System */
+/* 4castaai - Design System */
 :root {
   /* Light theme: Crisp, Professional, High Contrast */
   --background: oklch(0.99 0.005 240);

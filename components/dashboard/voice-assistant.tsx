@@ -262,7 +262,7 @@ export function VoiceAssistant() {
             <CardHeader className="flex flex-row items-center justify-between pb-2">
               <CardTitle className="text-lg flex items-center gap-2">
                 <Sparkles className="w-5 h-5 text-primary" />
-                4casta AI
+                4castaai
               </CardTitle>
               <Button variant="ghost" size="icon" onClick={() => setIsOpen(false)}>
                 <X className="w-4 h-4" />

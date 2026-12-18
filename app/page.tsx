@@ -165,7 +165,7 @@ export default function HomePage() {
                 <div className="flex flex-col md:flex-row items-center justify-between gap-8">
                   <div className="text-center md:text-left">
                     <h3 className="text-3xl font-black mb-4">Try Voice Commands</h3>
-                    <p className="text-xl text-muted-foreground font-medium italic">"Hey 4casta, show me the Q3 projections for the Sydney branch..."</p>
+                    <p className="text-xl text-muted-foreground font-medium italic">"Hey 4castaai, show me the Q3 projections for the Sydney branch..."</p>
                   </div>
                   <div className="flex flex-wrap justify-center gap-4">
                     <Badge variant="outline" className="text-lg py-2 px-6 border-primary/30 text-primary font-bold">"Go to forecast"</Badge>
@@ -260,7 +260,7 @@ export default function HomePage() {
                 Ready to Transform Your Forecasting?
               </h2>
               <p className="text-xl sm:text-2xl text-muted-foreground mb-12 font-medium leading-relaxed">
-                Join forward-thinking teams using 4casta to predict trends,
+                Join forward-thinking teams using 4castaai to predict trends,
                 optimize resources, and drive growth.
               </p>
               <Link href="/auth/login">
@@ -283,7 +283,7 @@ export default function HomePage() {
                 <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-primary to-cyan-400 flex items-center justify-center">
                   <Zap className="w-5 h-5 text-white" />
                 </div>
-                <span className="text-2xl font-black tracking-tighter">4casta</span>
+                <span className="text-2xl font-black tracking-tighter">4castaai</span>
               </div>
               <p className="text-lg text-muted-foreground font-medium max-w-sm">
                 The next generation of branch forecasting, powered by voice-first AI technology.
@@ -308,7 +308,7 @@ export default function HomePage() {
           </div>
           <div className="pt-12 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-6">
             <p className="text-sm font-bold text-muted-foreground">
-              &copy; 2026 4casta Platform. All rights reserved.
+              &copy; 2026 4castaai Platform. All rights reserved.
             </p>
             <div className="flex items-center gap-6">
               <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />

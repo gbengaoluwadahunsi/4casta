@@ -9,8 +9,8 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: '4casta - Branch Forecasting',
-  description: '4casta - Private branch forecasting platform with voice-first AI',
+  title: '4castaai - Branch Forecasting',
+  description: '4castaai - Private branch forecasting platform with voice-first AI',
   icons: {
     icon: '/icon.svg',
     apple: '/icon.svg',

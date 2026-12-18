@@ -78,7 +78,7 @@ export default function SignUpPage() {
           <div className="space-y-1">
             <CardTitle className="text-2xl font-bold">Create account</CardTitle>
             <CardDescription className="text-muted-foreground">
-              Sign up to access the 4casta forecasting platform
+              Sign up to access the 4castaai forecasting platform
             </CardDescription>
           </div>
         </CardHeader>

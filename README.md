@@ -1,10 +1,10 @@
-# 4casta – Private Branch Forecasting with Voice-First AI
+# 4castaai – Private Branch Forecasting with Voice-First AI
 
-**4casta** is a premium, local-first forecasting platform designed for managing and predicting operational performance across 46 branches and 7 regions. It features a sophisticated Voice-First AI assistant for hands-free navigation and deep data insights.
+**4castaai** is a premium, local-first forecasting platform designed for managing and predicting operational performance across 46 branches and 7 regions. It features a sophisticated Voice-First AI assistant for hands-free navigation and deep data insights.
 
 ## 🚀 Core Architecture
 
-Unlike traditional web apps, **4casta** is built with a **local-first** philosophy. It uses **Dexie.js (IndexedDB)** for persistent, high-performance client-side data management, allowing for instant dashboard updates and smooth performance even with large historical datasets (2023–2025).
+Unlike traditional web apps, **4castaai** is built with a **local-first** philosophy. It uses **Dexie.js (IndexedDB)** for persistent, high-performance client-side data management, allowing for instant dashboard updates and smooth performance even with large historical datasets (2023–2025).
 
 ## 🎙️ Voice-First AI Assistant
 
