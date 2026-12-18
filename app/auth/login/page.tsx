@@ -69,7 +69,7 @@ function LoginForm() {
                 </div>
               </div>
               <span className="text-2xl font-bold tracking-tight">
-                4<span className="text-primary">casta</span>
+                4<span className="text-primary">castaai</span>
               </span>
             </Link>
           </div>

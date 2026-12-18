@@ -85,7 +85,7 @@ export function DashboardSidebar({ profile, regions = [], branches = [] }: { pro
             <Zap className="w-4 h-4 text-primary-foreground" />
           </div>
           <span className="text-lg font-bold hidden md:block text-sidebar-foreground">
-            4<span className="text-primary">casta</span>
+            4<span className="text-primary">castaai</span>
           </span>
         </Link>
       </div>

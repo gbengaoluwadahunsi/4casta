@@ -33,7 +33,7 @@ export default function HomePage() {
                 <div className="absolute -inset-1 bg-gradient-to-br from-primary to-cyan-400 rounded-xl blur opacity-20 group-hover:opacity-40 transition-opacity" />
               </div>
               <span className="text-xl sm:text-2xl font-bold tracking-tight">
-                4<span className="text-primary">casta</span>
+                4<span className="text-primary">castaai</span>
               </span>
             </Link>
 

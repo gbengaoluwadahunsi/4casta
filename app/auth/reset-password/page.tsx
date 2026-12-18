@@ -46,7 +46,7 @@ export default function ResetPasswordPage() {
                   <Zap className="w-6 h-6 text-white" />
                 </div>
                 <span className="text-2xl font-bold text-white">
-                  4<span className="text-primary">casta</span>
+                  4<span className="text-primary">castaai</span>
                 </span>
               </Link>
             </div>
@@ -87,7 +87,7 @@ export default function ResetPasswordPage() {
                 <Zap className="w-6 h-6 text-white" />
               </div>
               <span className="text-2xl font-bold text-white">
-                4<span className="text-primary">casta</span>
+                4<span className="text-primary">castaai</span>
               </span>
             </Link>
           </div>
